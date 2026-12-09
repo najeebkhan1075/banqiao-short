@@ -1,0 +1,4 @@
+# Banqiao Dam (1975) short
+Queue 5 #17 cartoon 3D short: Typhoon Nina stalled over Henan in August 1975, more than a year's rain in a day, Banqiao and 61 other dams failed, flood across 12,000 km2 affecting >10 million people; official toll 26,000, later estimates including famine/disease far higher (range to ~240,000, disputed). Memorial tone, no bodies/jokes. Rebuilt by 1993; lesson: design for the impossible flood, emergency spillways, communications, evacuation.
+Composition BanqiaoShort, 2040 frames, 30 fps, 2K 1440x2560 final.
+Workflow: ~/workspace/banqiao-workflow-render.yml (add via GitHub web UI, trigger, watchman). 20 chunks, env-mode CHUNK_START/CHUNK_END/SCALE=1.3333, %05d.jpeg stitch, -framerate 30 before -i, no -shortest. GitHub is the render platform. Repo najeebkhan1075/banqiao-short (no workflow files in repo push).

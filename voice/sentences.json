@@ -1,0 +1,140 @@
+{
+ "full_duration": 67.987167,
+ "sentence_sum_raw": 73.504083,
+ "scale": 0.9249440877998574,
+ "sentences": [
+  {
+   "sentence": "In one night in nineteen seventy-five, sixty-two dams failed across Henan, China.",
+   "start": 0.0,
+   "end": 4.181,
+   "duration": 4.181,
+   "words": 12
+  },
+  {
+   "sentence": "Banqiao Dam stood on the Ru River, built to control floods and store water.",
+   "start": 4.181,
+   "end": 8.061,
+   "duration": 3.88,
+   "words": 14
+  },
+  {
+   "sentence": "People called it the iron dam, designed for a once-in-a-thousand-years rain.",
+   "start": 8.061,
+   "end": 11.858,
+   "duration": 3.798,
+   "words": 11
+  },
+  {
+   "sentence": "Then Typhoon Nina stalled inland, met cold air, and refused to move on.",
+   "start": 11.858,
+   "end": 15.957,
+   "duration": 4.099,
+   "words": 13
+  },
+  {
+   "sentence": "More than a metre of rain fell in one day, more than a normal year.",
+   "start": 15.957,
+   "end": 19.344,
+   "duration": 3.386,
+   "words": 15
+  },
+  {
+   "sentence": "Reservoirs filled beyond their design.",
+   "start": 19.344,
+   "end": 21.524,
+   "duration": 2.181,
+   "words": 5
+  },
+  {
+   "sentence": "Telephones failed, and warnings could not reach many villages below.",
+   "start": 21.524,
+   "end": 24.993,
+   "duration": 3.469,
+   "words": 10
+  },
+  {
+   "sentence": "Workers tried to protect the crest as water spilled over the earthen dam.",
+   "start": 24.993,
+   "end": 28.352,
+   "duration": 3.359,
+   "words": 13
+  },
+  {
+   "sentence": "Shortly after one in the morning on August eighth, Banqiao gave way.",
+   "start": 28.352,
+   "end": 31.711,
+   "duration": 3.359,
+   "words": 12
+  },
+  {
+   "sentence": "Shimantan and dozens of smaller dams also failed, pouring into already flooded land.",
+   "start": 31.711,
+   "end": 35.755,
+   "duration": 4.044,
+   "words": 13
+  },
+  {
+   "sentence": "It was like a row of full buckets tipping into the next: nowhere for the water to go.",
+   "start": 35.755,
+   "end": 39.416,
+   "duration": 3.661,
+   "words": 18
+  },
+  {
+   "sentence": "The flood covered twelve thousand square kilometres and affected more than ten million people.",
+   "start": 39.416,
+   "end": 43.433,
+   "duration": 4.017,
+   "words": 14
+  },
+  {
+   "sentence": "The official count says twenty-six thousand died in the floods.",
+   "start": 43.433,
+   "end": 46.49,
+   "duration": 3.058,
+   "words": 10
+  },
+  {
+   "sentence": "Later estimates, including famine and disease, are far higher.",
+   "start": 46.49,
+   "end": 49.52,
+   "duration": 3.03,
+   "words": 9
+  },
+  {
+   "sentence": "The exact toll is still disputed, and every number was a person, a family, a home.",
+   "start": 49.52,
+   "end": 54.304,
+   "duration": 4.784,
+   "words": 16
+  },
+  {
+   "sentence": "Banqiao was rebuilt by nineteen ninety-three, with a warning: design for the impossible flood, with emergency spillways, communications, and evacuation plans.",
+   "start": 54.304,
+   "end": 62.076,
+   "duration": 7.771,
+   "words": 21
+  },
+  {
+   "sentence": "A dam must not only hold water.",
+   "start": 62.076,
+   "end": 64.339,
+   "duration": 2.263,
+   "words": 7
+  },
+  {
+   "sentence": "It must safely let the worst water pass.",
+   "start": 64.339,
+   "end": 66.684,
+   "duration": 2.345,
+   "words": 8
+  },
+  {
+   "sentence": "Remember Banqiao.",
+   "start": 66.684,
+   "end": 67.987,
+   "duration": 1.304,
+   "words": 2
+  }
+ ]
+}

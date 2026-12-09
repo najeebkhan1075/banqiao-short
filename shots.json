@@ -1,0 +1,86 @@
+{
+ "duration_s": 67.987,
+ "flash": [
+  125,
+  129
+ ],
+ "fps": 30,
+ "note": "1 hook 62 dams storm cascade, 2 setting Ru River dam village, 3 iron dam gates, 4 typhoon Nina stalls, 5 metre rain gauge, 6 reservoirs full telephones failed, 7 workers sandbags overtopping, 8 breach Aug 8 1am, 9 cascade Shimantan+dozens, 10 buckets analogy, 11 floodplain rescue boat, 12 memorial candles official/estimates, 13 family disputed toll golden, 14 rebuilt spillways warning road, 15 remember golden calm dam",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 125
+  },
+  {
+   "id": 2,
+   "a": 125,
+   "b": 242
+  },
+  {
+   "id": 3,
+   "a": 242,
+   "b": 356
+  },
+  {
+   "id": 4,
+   "a": 356,
+   "b": 479
+  },
+  {
+   "id": 5,
+   "a": 479,
+   "b": 580
+  },
+  {
+   "id": 6,
+   "a": 580,
+   "b": 750
+  },
+  {
+   "id": 7,
+   "a": 750,
+   "b": 851
+  },
+  {
+   "id": 8,
+   "a": 851,
+   "b": 951
+  },
+  {
+   "id": 9,
+   "a": 951,
+   "b": 1073
+  },
+  {
+   "id": 10,
+   "a": 1073,
+   "b": 1182
+  },
+  {
+   "id": 11,
+   "a": 1182,
+   "b": 1303
+  },
+  {
+   "id": 12,
+   "a": 1303,
+   "b": 1486
+  },
+  {
+   "id": 13,
+   "a": 1486,
+   "b": 1629
+  },
+  {
+   "id": 14,
+   "a": 1629,
+   "b": 1862
+  },
+  {
+   "id": 15,
+   "a": 1862,
+   "b": 2040
+  }
+ ]
+}
